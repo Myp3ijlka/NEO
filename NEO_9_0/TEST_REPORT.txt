@@ -1,0 +1,15 @@
+....paired seed 8100000: 6 conditions
+.....paired seed 8100000: 5 conditions
+..............NEO 9.0: imported committed memory after 1103 lives; new history is separate.
+......./tmp/neo82/test_hotfix.py:70: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpvdd4h93v/statistics.csv' mode='r' encoding='utf-8'>
+  self.assertEqual(len(list(csv.DictReader((repo.path/'statistics.csv').open()))),1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./tmp/neo82/test_hotfix.py:56: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpqjtkotap/statistics.csv' mode='r' encoding='utf-8'>
+  self.assertEqual(len(list(csv.DictReader((repo.path/'statistics.csv').open()))),1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+....NEO 9.0: imported committed memory after 1464 lives; new history is separate.
+..
+----------------------------------------------------------------------
+Ran 37 tests in 23.510s
+
+OK
